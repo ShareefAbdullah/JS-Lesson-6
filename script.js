@@ -1,4 +1,4 @@
-//Javascript
+//Javascript - Lesson 6
 //Task 1
 const arr_1= [101, 202, 303, 404, 505];
 const arr_2 = [606, 707, 808, 909];
